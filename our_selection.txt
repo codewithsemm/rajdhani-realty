@@ -1,0 +1,11 @@
+Our primary color is Navy Blue (#142B45), and our secondary color is Royal Gold (#C49A50). We will use Off-White (#F7F5F0) as the background color.
+
+Primary Color: Navy #1B3A6B
+Secondary Color: Gold #D4A24C
+Background Color: Soft BG #F4F7FB
+Text Color: #1F2937
+
+
+Font	Weights
+Inter	400, 500, 600, 700
+Playfair Display	500, 600, 700
